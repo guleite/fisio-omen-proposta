@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fisio Omen | Fisioterapia Pélvica Masculina em Brasília · Dr. Lucas Bonane</title>
+<meta name="description" content="Fisioterapia pélvica masculina em Brasília (Asa Norte). Reabilitação pré e pós-prostatectomia, incontinência urinária, disfunção sexual, bexiga hiperativa e dor pélvica, com discrição total e integração ao seu urologista.">
+<meta name="theme-color" content="#0B151C">
+<link rel="icon" type="image/png" href="img/favicon.png" id="favicon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CURSOR SPOTLIGHT -->
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header class="hdr" id="hdr">
+  <a href="#topo" class="hdr__logo" aria-label="Fisio Omen, início">
+    <img src="img/logo-light.png" alt="Fisio Omen" width="210" height="38">
+  </a>
+  <nav class="hdr__nav" id="nav" aria-label="Principal">
+    <a href="#perguntas">Perguntas</a>
+    <a href="#mapa">Seu mapa</a>
+    <a href="#tratamentos">Tratamentos</a>
+    <a href="#prostata">Próstata</a>
+    <a href="#dr-lucas">Dr. Lucas</a>
+    <a href="#local">Localização</a>
+  </nav>
+  <div class="hdr__act">
+    <button class="discreet" id="discreetBtn" type="button" aria-pressed="false" title="Modo discreto: borra o conteúdo e disfarça a aba">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M3 3l18 18"/></svg>
+      <span>Modo discreto</span>
+    </button>
+    <button class="btn btn--sm btn--steel" data-open-form type="button">Agendar avaliação</button>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- SCROLL BEZEL -->
+<div class="bezel" id="bezel" aria-hidden="true">
+  <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="bezel__t"/><circle cx="30" cy="30" r="26" class="bezel__p" id="bezelP"/></svg>
+  <span id="bezelN" class="mono">00</span>
+</div>
+
+<main id="conteudo">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="topo">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow mono reveal"><span class="dot"></span>Fisioterapia pélvica masculina · Asa Norte, Brasília</p>
+      <h1 class="hero__title">
+        <span class="line"><span class="w">Recupere</span> <span class="w">o</span> <span class="w">controle</span></span>
+        <span class="line"><span class="w">da</span> <span class="w">sua</span> <span class="w">saúde</span></span>
+        <span class="line rot-wrap"><span class="rot" id="rot"><em>urinária.</em><em>sexual.</em><em>pélvica.</em></span></span>
+      </h1>
+      <p class="hero__sub reveal" data-sens>Tratamento baseado em evidências científicas, com rigor técnico, discrição total e acompanhamento integrado ao seu urologista.</p>
+      <div class="hero__cta reveal">
+        <button class="btn btn--steel" data-open-form type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.3 17.2L2 22l4.9-1.3A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-3 .8.8-2.9-.2-.3A9 9 0 1 1 12 20.5Zm5-6.7c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.6.1a7.4 7.4 0 0 1-3.7-3.2c-.3-.5.3-.4.8-1.4.1-.2 0-.3 0-.5l-.9-2c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+          Agendar minha avaliação
+        </button>
+        <a class="btn btn--ghost" href="#mapa">Entender meu caso</a>
+      </div>
+      <ul class="hero__facts reveal">
+        <li><b>Sala</b> 100% privativa</li>
+        <li><b>Integração</b> com urologistas do DF</li>
+        <li><b>Atendimento</b> do primeiro contato à alta</li>
+      </ul>
+    </div>
+
+    <div class="hero__dial" id="dial" aria-hidden="true">
+      <svg class="dial__svg" viewBox="0 0 600 600">
+        <defs>
+          <path id="ringPath" d="M300,300 m-262,0 a262,262 0 1,1 524,0 a262,262 0 1,1 -524,0"/>
+          <linearGradient id="arcG" x1="0" x2="1"><stop offset="0" stop-color="#289CD3"/><stop offset="1" stop-color="#9ED8F2"/></linearGradient>
+        </defs>
+        <g class="dial__text"><text><textPath href="#ringPath" textLength="1630" lengthAdjust="spacing">FISIOTERAPIA PÉLVICA MASCULINA · BRASÍLIA · DISCRIÇÃO TOTAL · BASEADO EM EVIDÊNCIA · </textPath></text></g>
+        <g class="dial__ticks" id="ticks"></g>
+        <circle cx="300" cy="300" r="214" class="dial__ring"/>
+        <circle cx="300" cy="300" r="214" class="dial__arc" id="dialArc"/>
+        <g class="dial__hand" id="hand"><line x1="300" y1="300" x2="300" y2="70"/><circle cx="300" cy="70" r="5"/></g>
+      </svg>
+      <div class="dial__face">
+        <img src="img/dr-lucas.jpg" alt="" width="890" height="1220">
+      </div>
+      <span class="dial__lbl dial__lbl--a mono">Dr. Lucas Bonane</span>
+      <span class="dial__lbl dial__lbl--b mono">Fisioterapeuta pélvico</span>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Escape de urina depois da cirurgia?</span><i>✳</i>
+      <span>Acorda várias vezes à noite para urinar?</span><i>✳</i>
+      <span>Ereção normal, mas o orgasmo demora?</span><i>✳</i>
+      <span>Libido baixa não é sinônimo de testosterona baixa</span><i>✳</i>
+      <span>Dor pélvica sem explicação?</span><i>✳</i>
+      <span>Não é coisa da idade</span><i>✳</i>
+      <span>Escape de urina depois da cirurgia?</span><i>✳</i>
+      <span>Acorda várias vezes à noite para urinar?</span><i>✳</i>
+      <span>Ereção normal, mas o orgasmo demora?</span><i>✳</i>
+      <span>Libido baixa não é sinônimo de testosterona baixa</span><i>✳</i>
+      <span>Dor pélvica sem explicação?</span><i>✳</i>
+      <span>Não é coisa da idade</span><i>✳</i>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PERGUNTAS ANÔNIMAS ================= -->
+<section class="sec sec--bone" id="perguntas">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="idx mono reveal">01 / Caixa anônima</p>
+      <h2 class="h2 reveal">Perguntas que homens <em>não fazem em voz alta.</em></h2>
+      <p class="lead reveal">Toque numa pergunta para ver a resposta do Dr. Lucas. Sem constrangimento, sem rodeios: é assim que a conversa acontece no consultório.</p>
+    </header>
+
+    <div class="qa" id="qa">
+      <article class="qa__card reveal" tabindex="0">
+        <p class="qa__meta mono">Anônimo · 23h41</p>
+        <h3 class="qa__q" data-sens>Operei a próstata e ainda uso absorvente. Isso é normal?</h3>
+        <div class="qa__a"><p>A perda de urina nas primeiras semanas após a prostatectomia é comum, mas não precisa ser permanente. A fisioterapia pélvica é uma das principais ferramentas para acelerar a recuperação da continência, e quanto antes começa, melhor.</p></div>
+        <span class="qa__tg" aria-hidden="true">+</span>
+      </article>
+      <article class="qa__card reveal" tabindex="0">
+        <p class="qa__meta mono">Anônimo · 02h17</p>
+        <h3 class="qa__q" data-sens>Acordo três vezes por noite para urinar. É coisa da idade?</h3>
+        <div class="qa__a"><p>Noctúria não é destino. Treino vesical, reeducação de hábitos e exercício terapêutico podem reduzir as idas ao banheiro, sem remédio como primeira resposta.</p></div>
+        <span class="qa__tg" aria-hidden="true">+</span>
+      </article>
+      <article class="qa__card reveal" tabindex="0">
+        <p class="qa__meta mono">Anônimo · 19h05</p>
+        <h3 class="qa__q" data-sens>Tenho ereção normal, mas o orgasmo demora demais. Isso é disfunção?</h3>
+        <div class="qa__a"><p>Sim, a ejaculação retardada também é uma disfunção sexual, e tem abordagem. Musculatura pélvica, sensibilidade, medicamentos e fatores emocionais entram na avaliação.</p></div>
+        <span class="qa__tg" aria-hidden="true">+</span>
+      </article>
+      <article class="qa__card reveal" tabindex="0">
+        <p class="qa__meta mono">Anônimo · 07h32</p>
+        <h3 class="qa__q" data-sens>Libido baixa quer dizer testosterona baixa?</h3>
+        <div class="qa__a"><p>Nem sempre. Sono, estresse, medicações, relacionamento e saúde pélvica também influenciam o desejo. Antes de buscar hormônio como resposta, vale uma avaliação completa.</p></div>
+        <span class="qa__tg" aria-hidden="true">+</span>
+      </article>
+      <article class="qa__card reveal" tabindex="0">
+        <p class="qa__meta mono">Anônimo · 10h50</p>
+        <h3 class="qa__q" data-sens>Café irrita a bexiga?</h3>
+        <div class="qa__a"><p>A cafeína pode aumentar urgência e frequência em quem tem a bexiga sensível. E não é só o café: chás, refrigerantes e energéticos também contam. Ajustar hábitos faz parte do tratamento.</p></div>
+        <span class="qa__tg" aria-hidden="true">+</span>
+      </article>
+      <article class="qa__card reveal" tabindex="0">
+        <p class="qa__meta mono">Anônimo · 22h08</p>
+        <h3 class="qa__q" data-sens>Meu remédio pode estar afetando minha vida sexual?</h3>
+        <div class="qa__a"><p>Alguns fármacos interferem na função sexual. Nunca suspenda por conta própria: converse com o seu médico. Na fisioterapia, cuidamos do que é muscular e funcional.</p></div>
+        <span class="qa__tg" aria-hidden="true">+</span>
+      </article>
+      <article class="qa__card reveal" tabindex="0">
+        <p class="qa__meta mono">Anônimo · 15h26</p>
+        <h3 class="qa__q" data-sens>Tenho diabetes e minha vida sexual mudou.</h3>
+        <div class="qa__a"><p>O diabetes pode afetar vasos e nervos ligados à ereção. Controle glicêmico, acompanhamento médico e reabilitação pélvica podem caminhar juntos.</p></div>
+        <span class="qa__tg" aria-hidden="true">+</span>
+      </article>
+      <article class="qa__card qa__card--cta reveal">
+        <p class="qa__meta mono">Sua vez</p>
+        <h3 class="qa__q">Ficou com uma pergunta que não está aqui?</h3>
+        <button class="btn btn--steel" data-open-form type="button">Perguntar em sigilo</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MAPA DE SINTOMAS ================= -->
+<section class="sec sec--ink map" id="mapa">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="idx mono reveal">02 / Leitura de sintomas</p>
+      <h2 class="h2 reveal">Monte o seu <em>mapa.</em></h2>
+      <p class="lead reveal">Marque o que você sente. O painel mostra quais linhas de tratamento da Fisio Omen se relacionam com o seu quadro. Não é diagnóstico: é o ponto de partida da conversa.</p>
+    </header>
+
+    <div class="map__grid">
+      <div class="map__chips reveal" id="chips">
+        <fieldset>
+          <legend class="mono">Urinário</legend>
+          <button type="button" class="chip" data-t="incont,prost">Escape ao tossir ou fazer força</button>
+          <button type="button" class="chip" data-t="bexiga">Urgência para urinar</button>
+          <button type="button" class="chip" data-t="bexiga">Acordo à noite para urinar</button>
+          <button type="button" class="chip" data-t="incont,bexiga">Gotejamento após urinar</button>
+        </fieldset>
+        <fieldset>
+          <legend class="mono">Cirurgia</legend>
+          <button type="button" class="chip" data-t="prost">Vou operar a próstata</button>
+          <button type="button" class="chip" data-t="prost,incont,sexual">Já operei a próstata</button>
+        </fieldset>
+        <fieldset>
+          <legend class="mono">Sexual</legend>
+          <button type="button" class="chip" data-t="sexual">Dificuldade de ereção</button>
+          <button type="button" class="chip" data-t="sexual">Ejaculação precoce ou tardia</button>
+          <button type="button" class="chip" data-t="sexual,dor">Dor na relação ou ao ejacular</button>
+        </fieldset>
+        <fieldset>
+          <legend class="mono">Dor e intestino</legend>
+          <button type="button" class="chip" data-t="dor">Dor no períneo ou pelve</button>
+          <button type="button" class="chip" data-t="intest">Dificuldade para evacuar</button>
+          <button type="button" class="chip" data-t="intest">Perda de controle intestinal</button>
+          <button type="button" class="chip" data-t="prev">Quero prevenir</button>
+        </fieldset>
+      </div>
+
+      <div class="panel reveal" id="panel">
+        <div class="panel__top">
+          <div class="gauge">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" class="gauge__t"/><circle cx="60" cy="60" r="50" class="gauge__p" id="gaugeP"/></svg>
+            <span class="gauge__n" id="gaugeN">0</span>
+          </div>
+          <div>
+            <p class="mono panel__lbl">Sinais marcados</p>
+            <p class="panel__best" id="best">Marque ao lado para iniciar a leitura.</p>
+          </div>
+        </div>
+        <ul class="bars" id="bars">
+          <li data-k="prost"><span>Reabilitação perioperatória de próstata</span><i><b></b></i></li>
+          <li data-k="incont"><span>Incontinência urinária</span><i><b></b></i></li>
+          <li data-k="bexiga"><span>Bexiga hiperativa e urgência</span><i><b></b></i></li>
+          <li data-k="sexual"><span>Disfunção sexual masculina</span><i><b></b></i></li>
+          <li data-k="dor"><span>Dor pélvica crônica</span><i><b></b></i></li>
+          <li data-k="intest"><span>Função evacuatória</span><i><b></b></i></li>
+          <li data-k="prev"><span>Saúde preventiva e educação pélvica</span><i><b></b></i></li>
+        </ul>
+        <label class="impact">
+          <span class="mono">Quanto isso interfere na sua rotina? <b id="impactV">5</b>/10</span>
+          <input type="range" min="1" max="10" value="5" id="impact">
+        </label>
+        <button class="btn btn--steel btn--full" id="mapCta" type="button">Levar meu mapa ao Dr. Lucas</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRATAMENTOS (horizontal) ================= -->
+<section class="hz" id="tratamentos">
+  <div class="hz__sticky">
+    <header class="hz__head">
+      <p class="idx mono">03 / Linhas de tratamento</p>
+      <h2 class="h2">Sete frentes. <em>Um mesmo rigor.</em></h2>
+      <div class="hz__prog"><b id="hzBar"></b></div>
+    </header>
+    <div class="hz__track" id="hzTrack">
+      <article class="tcard">
+        <figure><img src="img/p-prostata.jpg" alt="Equipe cirúrgica em centro cirúrgico" loading="lazy"></figure>
+        <div class="tcard__b">
+          <span class="tcard__n">01</span>
+          <h3>Reabilitação perioperatória de próstata</h3>
+          <p data-sens>Preparo muscular antes da prostatectomia e reabilitação da continência e da função pélvica depois dela, em comunicação direta com o seu urologista.</p>
+          <ul class="tags mono"><li>Pré-operatório</li><li>Pós-operatório</li></ul>
+        </div>
+      </article>
+      <article class="tcard">
+        <figure><img src="img/p-sexual.jpg" alt="Casal de mãos dadas" loading="lazy"></figure>
+        <div class="tcard__b">
+          <span class="tcard__n">02</span>
+          <h3>Disfunção sexual masculina</h3>
+          <p data-sens>Disfunção erétil, ejaculação precoce ou tardia e dor sexual, com protocolo próprio desenvolvido pelo Dr. Lucas e recursos tecnológicos para reabilitação funcional.</p>
+          <ul class="tags mono"><li>Protocolo próprio</li><li>Sigilo</li></ul>
+        </div>
+      </article>
+      <article class="tcard">
+        <figure><img src="img/p-incontinencia.jpg" alt="Homem jogando golfe ao ar livre" loading="lazy"></figure>
+        <div class="tcard__b">
+          <span class="tcard__n">03</span>
+          <h3>Incontinência urinária</h3>
+          <p data-sens>Exercício terapêutico, reeducação funcional e orientação comportamental para devolver a segurança no dia a dia, sem procedimentos invasivos.</p>
+          <ul class="tags mono"><li>Não invasivo</li><li>Reeducação</li></ul>
+        </div>
+      </article>
+      <article class="tcard">
+        <figure><img src="img/p-bexiga.jpg" alt="Homem dormindo em quarto escuro" loading="lazy"></figure>
+        <div class="tcard__b">
+          <span class="tcard__n">04</span>
+          <h3>Bexiga hiperativa e urgência urinária</h3>
+          <p data-sens>Urgência, aumento de frequência e noctúria tratados com abordagem não medicamentosa, focada em treino vesical e controle muscular.</p>
+          <ul class="tags mono"><li>Noctúria</li><li>Sem medicação</li></ul>
+        </div>
+      </article>
+      <article class="tcard">
+        <figure><img src="img/p-dor.jpg" alt="Fisioterapeuta em atendimento manual" loading="lazy"></figure>
+        <div class="tcard__b">
+          <span class="tcard__n">05</span>
+          <h3>Dor pélvica crônica</h3>
+          <p data-sens>Dor pélvica, perineal ou no baixo ventre tratada com fisioterapia pélvica, biomecânica aplicada e técnicas de shiatsu.</p>
+          <ul class="tags mono"><li>Biomecânica</li><li>Shiatsu</li></ul>
+        </div>
+      </article>
+      <article class="tcard">
+        <figure><img src="img/p-intestino.jpg" alt="Alimentos ricos em fibras" loading="lazy"></figure>
+        <div class="tcard__b">
+          <span class="tcard__n">06</span>
+          <h3>Alterações da função evacuatória</h3>
+          <p data-sens>Disfunções de controle e de esvaziamento intestinal, com abordagem funcional e educativa sobre musculatura, postura e hábitos.</p>
+          <ul class="tags mono"><li>Funcional</li><li>Educativo</li></ul>
+        </div>
+      </article>
+      <article class="tcard">
+        <figure><img src="img/p-prevencao.jpg" alt="Garrafa de água sobre mesa escura" loading="lazy"></figure>
+        <div class="tcard__b">
+          <span class="tcard__n">07</span>
+          <h3>Saúde preventiva e educação pélvica</h3>
+          <p data-sens>Prevenção e saúde urinária: alimentação, hidratação e exercício orientados para você chegar bem aos 50, 60, 70 anos.</p>
+          <ul class="tags mono"><li>Prevenção</li><li>Longevidade</li></ul>
+        </div>
+      </article>
+      <article class="tcard tcard--end">
+        <div class="tcard__b">
+          <span class="tcard__n">→</span>
+          <h3>Não sabe por onde começar?</h3>
+          <p>A primeira sessão é inteira dedicada à avaliação. Você sai sabendo o que tem e o que fazer.</p>
+          <button class="btn btn--steel" data-open-form type="button">Agendar avaliação</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MITOS ================= -->
+<section class="myth" id="mitos">
+  <div class="myth__bg" style="background-image:url(img/mito-bike.jpg)" data-par></div>
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="idx mono reveal">04 / Corrigindo o registro</p>
+      <h2 class="h2 reveal">Não é resignação. <em>Não é inevitável.</em></h2>
+    </header>
+    <ol class="myth__list">
+      <li class="mrow"><span class="mrow__m">“É coisa da idade.”</span><span class="mrow__f">É uma condição tratável, em qualquer idade.</span></li>
+      <li class="mrow"><span class="mrow__m">“Depois da cirurgia, é assim mesmo.”</span><span class="mrow__f">A continência pode ser reabilitada, e quanto antes, melhor.</span></li>
+      <li class="mrow"><span class="mrow__m">“Fisioterapia pélvica é coisa de mulher.”</span><span class="mrow__f">O assoalho pélvico masculino também adoece, e responde ao treino.</span></li>
+      <li class="mrow"><span class="mrow__m">“Só remédio ou cirurgia resolvem.”</span><span class="mrow__f">Exercício terapêutico e reeducação são primeira linha em muitos casos.</span></li>
+      <li class="mrow"><span class="mrow__m">“Falar disso é constrangedor.”</span><span class="mrow__f">Aqui é uma conversa técnica, entre homens, em sala privativa.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= JORNADA PRÓSTATA ================= -->
+<section class="sec sec--ink jr" id="prostata">
+  <div class="jr__bg" style="background-image:url(img/centro-cirurgico.jpg)"></div>
+  <div class="wrap jr__grid">
+    <div class="jr__side">
+      <p class="idx mono reveal">05 / Prostatectomia</p>
+      <h2 class="h2 reveal">Do diagnóstico <em>à alta.</em></h2>
+      <p class="lead reveal">A jornada de quem vai operar ou já operou a próstata, com o fisioterapeuta presente em cada fase e falando a mesma língua do seu urologista.</p>
+      <div class="jr__meter reveal">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" class="jm__t"/><circle cx="100" cy="100" r="84" class="jm__p" id="jmP"/></svg>
+        <div class="jr__meter-c">
+          <span class="mono">Fase</span>
+          <b id="jmPhase">Diagnóstico</b>
+          <span class="mono" id="jmN">1 de 6</span>
+        </div>
+      </div>
+    </div>
+    <ol class="jr__steps" id="jrSteps">
+      <li data-ph="Diagnóstico"><span class="jr__n mono">01</span><h3>Diagnóstico</h3><p>Você recebeu a indicação de cirurgia. É aqui que a preparação começa, não depois.</p></li>
+      <li data-ph="Pré-operatório"><span class="jr__n mono">02</span><h3>Pré-operatório</h3><p>Treino do assoalho pélvico antes da cirurgia: você chega ao centro cirúrgico sabendo ativar a musculatura certa.</p></li>
+      <li data-ph="Cirurgia"><span class="jr__n mono">03</span><h3>Cirurgia</h3><p>O seu urologista conduz. A Fisio Omen mantém contato direto com ele para alinhar o plano.</p></li>
+      <li data-ph="Pós-sonda"><span class="jr__n mono">04</span><h3>Retirada da sonda</h3><p>Início da reabilitação da continência, com progressão segura e orientação para casa.</p></li>
+      <li data-ph="Reabilitação"><span class="jr__n mono">05</span><h3>Reabilitação</h3><p>Exercício terapêutico e recursos tecnológicos para continência e função sexual, sessão a sessão.</p></li>
+      <li data-ph="Alta"><span class="jr__n mono">06</span><h3>Alta</h3><p>Relatório detalhado ao seu médico e plano de manutenção, se for o caso.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= PROTOCOLO (4 passos) ================= -->
+<section class="sec sec--bone" id="protocolo">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="idx mono reveal">06 / Como funciona</p>
+      <h2 class="h2 reveal">Quatro passos. <em>Nenhuma fila.</em></h2>
+    </header>
+    <div class="acc" id="acc">
+      <article class="acc__item is-on reveal" tabindex="0">
+        <span class="acc__n">1</span>
+        <div class="acc__c">
+          <h3>Primeiro contato</h3>
+          <p>Pelo WhatsApp, respondido pelo próprio Dr. Lucas. Sem burocracia, sem fila de espera.</p>
+        </div>
+      </article>
+      <article class="acc__item reveal" tabindex="0">
+        <span class="acc__n">2</span>
+        <div class="acc__c">
+          <h3>Avaliação completa</h3>
+          <p>A primeira sessão é inteira dedicada a você: anamnese, revisão de exames, avaliação física e explicação clara do quadro.</p>
+        </div>
+      </article>
+      <article class="acc__item reveal" tabindex="0">
+        <span class="acc__n">3</span>
+        <div class="acc__c">
+          <h3>Tratamento monitorado</h3>
+          <p>Plano personalizado, evolução medida sessão a sessão e contato direto com o seu urologista.</p>
+        </div>
+      </article>
+      <article class="acc__item reveal" tabindex="0">
+        <span class="acc__n">4</span>
+        <div class="acc__c">
+          <h3>Alta com relatório</h3>
+          <p>Orientações finais, relatório detalhado ao médico e manutenção periódica, quando necessária.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DR LUCAS ================= -->
+<section class="sec sec--ink dr" id="dr-lucas">
+  <div class="wrap dr__grid">
+    <figure class="dr__photo reveal">
+      <img src="img/dr-lucas.jpg" alt="Dr. Lucas Bonane, fisioterapeuta pélvico" loading="lazy" width="890" height="1220">
+      <span class="scan" aria-hidden="true"></span>
+      <figcaption class="mono">Dr. Lucas Bonane · Fisio Omen</figcaption>
+    </figure>
+    <div class="dr__txt">
+      <p class="idx mono reveal">07 / Quem conduz</p>
+      <h2 class="dr__name reveal">Lucas <em>Bonane</em></h2>
+      <p class="lead reveal">Um dos poucos fisioterapeutas homens dedicados à saúde pélvica masculina em Brasília. Do primeiro “oi” no WhatsApp à alta, é ele quem atende você.</p>
+      <ul class="creds" id="creds">
+        <li>Graduação em Fisioterapia</li>
+        <li>Pós-graduação em Reabilitação do Assoalho Pélvico</li>
+        <li>Pós-graduação em Fisioterapia Oncológica</li>
+        <li>Mestrando em Ciências da Reabilitação, UnB</li>
+        <li>Formação em Shiatsu aplicado à dor crônica</li>
+        <li>Apresentações em congressos de medicina</li>
+      </ul>
+      <blockquote class="dr__q reveal">“Aqui não existe tratamento genérico. Cada protocolo é atualizado com o que a ciência publica de mais recente.”</blockquote>
+      <div class="stats">
+        <div class="stat reveal"><b data-count="6">0</b><span>anos à frente da Fisio Omen</span></div>
+        <div class="stat reveal"><b data-count="2022">0</b><span>dedicação à saúde pélvica desde</span></div>
+        <div class="stat reveal"><b data-count="7">0</b><span>linhas de tratamento especializadas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIGILO ================= -->
+<section class="sec sec--bone sig" id="sigilo">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="idx mono reveal">08 / Protocolo de sigilo</p>
+      <h2 class="h2 reveal">Discrição não é detalhe. <em>É método.</em></h2>
+    </header>
+    <ul class="sig__list">
+      <li class="sig__row"><span class="mono">A</span><p>Atendimento em <span class="red">sala privativa</span>, totalmente reservada, num edifício comercial da Asa Norte.</p></li>
+      <li class="sig__row"><span class="mono">B</span><p>Conversa direta pelo WhatsApp com o <span class="red">próprio fisioterapeuta</span>, sem intermediários.</p></li>
+      <li class="sig__row"><span class="mono">C</span><p>Sessões individuais, <span class="red">um paciente por vez</span>, sem sala de espera cheia.</p></li>
+      <li class="sig__row"><span class="mono">D</span><p>Informações clínicas compartilhadas <span class="red">só com o seu médico</span>, com a sua autorização.</p></li>
+      <li class="sig__row"><span class="mono">E</span><p>Abordagem <span class="red">menos invasiva</span>, sempre explicada antes e feita com o seu consentimento.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= RELATOS ================= -->
+<section class="sec sec--ink rel" id="relatos">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="idx mono reveal">09 / Relatos de pacientes</p>
+      <h2 class="h2 reveal">Histórias de quem <em>recuperou o controle.</em></h2>
+    </header>
+    <div class="rel__stage reveal" id="relStage">
+      <div class="rel__slides" id="relSlides">
+        <figure class="rel__s is-on"><blockquote>No primeiro dia cheguei um pouco tímido, pois nunca havia feito fisioterapia pélvica, mas ele me deixou super à vontade, demonstrou cuidado e bastante conhecimento.</blockquote><figcaption><b>Getulio J.</b><span class="mono">Paciente · avaliação Google</span></figcaption></figure>
+        <figure class="rel__s"><blockquote>Foi com a interferência dele que meu urologista efetuou um procedimento extra na minha operação, me poupando de outra intervenção futuramente.</blockquote><figcaption><b>Eduardo F.</b><span class="mono">Paciente · avaliação Google</span></figcaption></figure>
+        <figure class="rel__s"><blockquote>No momento em que eu estava mais desesperado, foi acolhedor e empático, me deixando mais calmo e, através da fisioterapia pélvica, resolvendo meu problema.</blockquote><figcaption><b>Pedro R.</b><span class="mono">Paciente · avaliação Google</span></figcaption></figure>
+        <figure class="rel__s"><blockquote>A minha evolução foi muito clara, rápida e permanente após o início do meu tratamento.</blockquote><figcaption><b>Luis Eduardo F.</b><span class="mono">Paciente · avaliação Google</span></figcaption></figure>
+        <figure class="rel__s"><blockquote>Profissional atencioso, fazendo ótimo trabalho na minha recuperação após cirurgia de próstata.</blockquote><figcaption><b>Ricardo M.</b><span class="mono">Paciente · avaliação Google</span></figcaption></figure>
+        <figure class="rel__s"><blockquote>Transmite a segurança tão necessária ao tipo de tratamento que faz.</blockquote><figcaption><b>Carlos C.</b><span class="mono">Paciente · avaliação Google</span></figcaption></figure>
+      </div>
+      <div class="rel__ctl">
+        <button type="button" class="rel__btn" id="relPrev" aria-label="Relato anterior">←</button>
+        <div class="rel__dots" id="relDots"></div>
+        <button type="button" class="rel__btn" id="relNext" aria-label="Próximo relato">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOCAL ================= -->
+<section class="sec sec--bone loc" id="local">
+  <div class="wrap loc__grid">
+    <div class="loc__txt">
+      <p class="idx mono reveal">10 / Onde estamos</p>
+      <h2 class="h2 reveal">No coração <em>da Asa Norte.</em></h2>
+      <address class="reveal">
+        Edifício Sagitarius<br>
+        SEPN 506, Bloco D, Sala 210<br>
+        Asa Norte, Brasília, DF · 70740-504
+      </address>
+      <ul class="pills reveal">
+        <li>Estacionamento no edifício</li>
+        <li>Sala privativa</li>
+        <li>Pix, cartão e parcelamento</li>
+        <li>Documentos para reembolso</li>
+        <li>Horários pelo WhatsApp</li>
+      </ul>
+      <div class="loc__cta reveal">
+        <button class="btn btn--steel" data-open-form type="button">Consultar horários</button>
+        <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=SEPN+506+Bloco+D+Asa+Norte+Brasilia" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+    </div>
+    <div class="loc__map reveal">
+      <iframe title="Mapa da Fisio Omen na Asa Norte" src="https://www.google.com/maps?q=SEPN+506+Bloco+D+Asa+Norte+Bras%C3%ADlia+DF&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <span class="loc__pin mono">SEPN 506 · Bl. D · Sl. 210</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec sec--ink faq" id="faq">
+  <div class="wrap faq__grid">
+    <header class="sec__head">
+      <p class="idx mono reveal">11 / Dúvidas frequentes</p>
+      <h2 class="h2 reveal">Antes de <em>agendar.</em></h2>
+    </header>
+    <div class="faq__list">
+      <details class="reveal"><summary>Quem vai me atender?</summary><p>O próprio Dr. Lucas Bonane, do primeiro contato no WhatsApp até a alta.</p></details>
+      <details class="reveal"><summary>Como é a primeira sessão?</summary><p>É uma sessão inteira de avaliação: conversa detalhada, revisão de exames, avaliação física e explicação do seu quadro e do plano de tratamento.</p></details>
+      <details class="reveal"><summary>O tratamento é invasivo?</summary><p>A abordagem prioriza cinesioterapia, biomecânica aplicada e reeducação funcional. Qualquer recurso é explicado antes e só é usado com o seu consentimento.</p></details>
+      <details class="reveal"><summary>Atende convênio?</summary><p>O atendimento é particular, com emissão de documentos para você solicitar reembolso ao seu plano de saúde.</p></details>
+      <details class="reveal"><summary>Ainda não operei a próstata. Já posso começar?</summary><p>Sim, e é o ideal. O preparo pré-operatório ajuda você a chegar à cirurgia com a musculatura treinada.</p></details>
+      <details class="reveal"><summary>Quais as formas de pagamento?</summary><p>Pix, transferência, dinheiro, cartão e parcelamento.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="final" id="agendar">
+  <div class="final__bg" style="background-image:url(img/cta-corrida.jpg)" data-par></div>
+  <div class="final__in">
+    <p class="idx mono reveal">12 / Primeiro passo</p>
+    <h2 class="final__t reveal">O controle volta <em>com método.</em></h2>
+    <p class="lead reveal">Conte o seu caso em poucas perguntas. O Dr. Lucas responde pessoalmente pelo WhatsApp.</p>
+    <button class="btn btn--steel btn--lg reveal" data-open-form type="button">Quero agendar minha avaliação</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__grid">
+    <div>
+      <img src="img/logo-light.png" alt="Fisio Omen" width="210" height="38" loading="lazy">
+      <p>Fisioterapia pélvica masculina · Dr. Lucas Bonane</p>
+    </div>
+    <div>
+      <p class="mono">Endereço</p>
+      <p>SEPN 506, Bloco D, Sala 210<br>Ed. Sagitarius · Asa Norte · Brasília, DF</p>
+    </div>
+    <div>
+      <p class="mono">Contato</p>
+      <p><a href="#" data-open-form>WhatsApp (61) 99383-0404</a><br><a href="https://www.instagram.com/bonanefisio/" target="_blank" rel="noopener">Instagram @bonanefisio</a></p>
+    </div>
+  </div>
+  <p class="ftr__note mono">© 2026 Fisio Omen. O conteúdo deste site é informativo e não substitui consulta profissional.</p>
+</footer>
+
+<!-- FLOAT WHATSAPP -->
+<button class="wa" data-open-form type="button" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.3 17.2L2 22l4.9-1.3A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-3 .8.8-2.9-.2-.3A9 9 0 1 1 12 20.5Zm5-6.7c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.6.1a7.4 7.4 0 0 1-3.7-3.2c-.3-.5.3-.4.8-1.4.1-.2 0-.3 0-.5l-.9-2c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+  <span class="wa__lbl">Falar com o Dr. Lucas</span>
+</button>
+
+<!-- TOAST -->
+<div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= MODAL FORM ================= -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__veil" data-close></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal__x" type="button" data-close aria-label="Fechar">×</button>
+    <div class="modal__head">
+      <img src="img/mark-light.png" alt="" width="44" height="44">
+      <div>
+        <p class="mono">Triagem confidencial</p>
+        <h2 id="mTitle">Conte o seu caso</h2>
+      </div>
+    </div>
+    <div class="steps" id="stepsBar"><i></i><i></i><i></i><i></i></div>
+
+    <form id="leadForm" novalidate>
+      <!-- STEP 1 -->
+      <fieldset class="st is-on" data-st="1">
+        <legend>Como podemos te chamar?</legend>
+        <label class="fld"><span>Nome</span><input type="text" name="nome" autocomplete="given-name" required placeholder="Seu nome"></label>
+        <label class="fld"><span>WhatsApp</span><input type="tel" name="tel" autocomplete="tel" required placeholder="(61) 90000-0000" inputmode="tel"></label>
+        <label class="fld"><span>Idade</span>
+          <select name="idade" required>
+            <option value="">Selecione</option>
+            <option>Até 39 anos</option><option>40 a 54 anos</option><option>55 a 69 anos</option><option>70 anos ou mais</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- STEP 2 -->
+      <fieldset class="st" data-st="2">
+        <legend>O que te trouxe até aqui?</legend>
+        <div class="opts" data-name="motivo">
+          <button type="button" class="opt" data-v="Vou operar a próstata (pré-operatório)">Vou operar a próstata</button>
+          <button type="button" class="opt" data-v="Já operei a próstata (pós-operatório)">Já operei a próstata</button>
+          <button type="button" class="opt" data-v="Incontinência urinária">Perda de urina</button>
+          <button type="button" class="opt" data-v="Urgência / noctúria">Urgência ou acordar à noite</button>
+          <button type="button" class="opt" data-v="Disfunção sexual">Disfunção sexual</button>
+          <button type="button" class="opt" data-v="Dor pélvica">Dor pélvica</button>
+          <button type="button" class="opt" data-v="Função intestinal">Função intestinal</button>
+          <button type="button" class="opt" data-v="Prevenção / outro">Prevenção ou outro</button>
+        </div>
+        <input type="hidden" name="motivo" required>
+      </fieldset>
+
+      <!-- STEP 3 -->
+      <fieldset class="st" data-st="3">
+        <legend>Há quanto tempo isso acontece?</legend>
+        <div class="opts opts--row" data-name="tempo">
+          <button type="button" class="opt" data-v="Menos de 3 meses">Menos de 3 meses</button>
+          <button type="button" class="opt" data-v="3 a 12 meses">3 a 12 meses</button>
+          <button type="button" class="opt" data-v="Mais de 1 ano">Mais de 1 ano</button>
+        </div>
+        <input type="hidden" name="tempo" required>
+        <p class="st__sub">Você tem acompanhamento com urologista?</p>
+        <div class="opts opts--row" data-name="uro">
+          <button type="button" class="opt" data-v="Sim">Sim</button>
+          <button type="button" class="opt" data-v="Não">Não</button>
+          <button type="button" class="opt" data-v="Procurando um">Procurando um</button>
+        </div>
+        <input type="hidden" name="uro" required>
+      </fieldset>
+
+      <!-- STEP 4 -->
+      <fieldset class="st" data-st="4">
+        <legend>Melhor período para atendimento</legend>
+        <div class="opts opts--row" data-name="periodo">
+          <button type="button" class="opt" data-v="Manhã">Manhã</button>
+          <button type="button" class="opt" data-v="Tarde">Tarde</button>
+          <button type="button" class="opt" data-v="Noite">Noite</button>
+        </div>
+        <input type="hidden" name="periodo" required>
+        <label class="fld"><span>Quer adiantar algo? (opcional)</span><textarea name="msg" rows="3" placeholder="Escreva com tranquilidade. Só o Dr. Lucas lê."></textarea></label>
+        <p class="lgpd">Seus dados são usados apenas para o contato sobre o seu atendimento.</p>
+      </fieldset>
+
+      <p class="err" id="formErr" role="alert"></p>
+      <div class="nav">
+        <button type="button" class="btn btn--line" id="prevBtn">Voltar</button>
+        <button type="button" class="btn btn--steel" id="nextBtn">Continuar</button>
+      </div>
+    </form>
+
+    <!-- DONE -->
+    <div class="done" id="done" hidden>
+      <svg class="done__ck" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" class="ck__c"/>
+        <path d="M38 62 l15 15 l30 -32" class="ck__p"/>
+      </svg>
+      <h3>Tudo certo, <span id="doneName"></span>.</h3>
+      <p>Suas respostas foram organizadas e o WhatsApp foi aberto com a mensagem pronta. É só enviar.</p>
+      <div class="done__act">
+        <a class="btn btn--steel" id="waAgain" href="#" target="_blank" rel="noopener">Ir para o WhatsApp</a>
+        <button type="button" class="btn btn--line" id="redo">Refazer formulário</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
